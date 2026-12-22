@@ -4,7 +4,12 @@
 
 extern "C" {
 #include "gap_all.h"   // GAP headers
+// GAP >= 4.15 only has the directory src/extra in the include path
+#if GAP_KERNEL_MAJOR_VERSION >= 10
+#include "../hookintrprtr.h"
+#else
 #include "hookintrprtr.h"
+#endif
 }
 
 #include "gap_cpp_headers/gap_cpp_mapping.hpp"
