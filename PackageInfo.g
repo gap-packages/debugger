@@ -88,7 +88,7 @@ AutoDoc := rec(
             "of the GNU Public License Version 3.\n"                              
             ),                                                                    
         Abstract := Concatenation(                                                
-            "Debugger is a &GAP; package which help debugging GAP code, ",
+            "Debugger is a &GAP; package which helps debugging GAP code, ",
             "adding breakpoints and the ability to call a function on ",
             "every line of code.\n"                                  
             ),                                                                    

@@ -47,7 +47,7 @@ DeclareGlobalFunction( "BreakNextLine" );
 #! @Arguments [function]
 #! @Description
 #!   Triggers <A>function</A> every time a new line of code
-#!   begin execution. by default, <A>function</A> will enter the
+#!   begins execution. by default, <A>function</A> will enter the
 #!   break loop. 
 #! 
 #!   Breaking on every line is disabled by passing <B>fail</B>.

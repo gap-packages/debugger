@@ -1,7 +1,7 @@
 <Chapter Label="Tutorials">
 <Heading>Getting started using debugger</Heading>
 
-Debugger is a &GAP; package which advanced some advanced debugging
+Debugger is a &GAP; package which adds some advanced debugging
 functionality to GAP. It does not replace GAP's builtin break loop,
 but provides new ways to access the break loop.<P/>
 
@@ -10,7 +10,7 @@ First, we explain in Section <Ref Sect="Tut:BreakPoint"/> how to
 set breakpoints.<P/>
 
 Then we show in Section <Ref Sect="Tut:CallFunc"/> how to create
-a function which will be called every before every line of GAP code.<P/>
+a function which will be called before every line of GAP code.<P/>
 
 <P/>
 
