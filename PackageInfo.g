@@ -71,6 +71,7 @@ Dependencies := rec(
   GAP := ">= 4.12",
   NeededOtherPackages := [ [ "GAPDoc", ">= 1.5" ] ],
   SuggestedOtherPackages := [ ],
+  TestPackages := [ [ "io", ">= 4.0" ] ],
   ExternalConditions := [ ],
 ),
 
