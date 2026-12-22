@@ -10,7 +10,7 @@ At present, there are two main features:
 
 * Breakpoints
  - The function AddBreakpoint(filename, line) will force GAP to break
-   when is reaches lines 'line' in file 'filename.
+   when it reaches line 'line' in file 'filename.
 
 * Controlling when to enter the break loop.
  - Once in the break loop, function BreakNextLine will make GAP break
